@@ -27,7 +27,7 @@
 | 
 |}
 
-== 2026年8月统计数据表 统计数据源地址:https://github.com/Jouleverse/workspace/blob/main/data/powh202608-raw.mediawiki(列名称内嵌原始链接) ==
+== 2026年8月统计数据表 统计数据源地址:https://github.com/Jouleverse/workspace/blob/main/data/powh202608-raw.mediawiki （列名称内嵌原始链接） ==
 
 统计人：J-67
 {|
