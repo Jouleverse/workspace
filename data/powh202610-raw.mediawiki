@@ -228,7 +228,7 @@
 |-
 | '''J-63''' || @Xx118795 || 0 || &nbsp; || &nbsp; || &nbsp; || &nbsp; || 0 || 0 || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || 0 || &nbsp; || &nbsp; || &nbsp; || 0 || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || 0 || 0 || 0.00 || &nbsp; || 0.00 
 |-
-| '''J-64''' || 元神道（机构） · 已撤销 key lost<br/>@huikygit || 0 || &nbsp; || &nbsp; || &nbsp; || &nbsp; || 0 || 0 || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || 0 || &nbsp; || &nbsp; || &nbsp; || 0 || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || 0 || 0 || 0.00 || &nbsp; || 0.00 
+| '''J-64''' || 元神道（机构）（联络人：老道）<br/>(key lost. revoked.)<br/>@huikygit || 0 || &nbsp; || &nbsp; || &nbsp; || &nbsp; || 0 || 0 || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || 0 || &nbsp; || &nbsp; || &nbsp; || 0 || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || 0 || 0 || 0.00 || &nbsp; || 0.00 
 |-
 | '''J-65''' || @edwardlong9996 || 0 || &nbsp; || &nbsp; || &nbsp; || 1 || 5 || 0 || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || 0 || &nbsp; || &nbsp; || &nbsp; || 0 || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || 0 || 0 || 0.00 || &nbsp; || 0.00
 |-
