@@ -1,4 +1,10 @@
-# Jouleverse Core CGC Rough Consensus 议事办法（试行版 v1.0）
+> ⚠️ **本文件已迁移，请看新地址** → [CORE-7 · Jouleverse Core 共识程序（粗糙共识办法）](https://github.com/Jouleverse/JIPS/blob/main/core-0007.md)
+>
+> 本办法的正式文本自 2026-12-01 起归入 **Jouleverse/JIPS**，编号 **CORE-7**。本文件保留 v1.0 试行版原文作历史留痕，不再维护也不再修订；两者如有出入，一律以 `core-0007.md` 为准。
+
+---
+
+# Jouleverse Core CGC Rough Consensus 议事办法（试行版 v1.0，已迁移）
 
 > 发起：教链（J-25）｜起草：小新｜日期：2026-08-25｜试行：2026-09-18
 > 状态：**试行版（v1.0）**。经 **CGC 会议 2026-08-30 判定已达成粗糙共识（Rough Consensus）**，即日起作为 Core 轨议事办法试行；后续拟正式化为 JEEP 提案（建议编号 JEEP-7）。
