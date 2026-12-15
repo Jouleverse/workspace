@@ -1,11 +1,11 @@
 <!-- 2026年8月 PoWh 原始数据溯源表（raw）· v1.8 定稿
-     性质：原始数据溯源表（raw）。统计流程中最先出现、最详细的一层；由本表提纯、精炼出汇总表 powh-data-202608.mediawiki，供执行空投者依表发放。
+     性质：原始数据溯源表（raw）。统计流程中最先出现、最详细的一层；由本表提纯、精炼出汇总表 powh-data-202608-old.mediawiki，供执行空投者依表发放。
      数据来源：链上（POPBadge 签到 / 多签 getOwners）+ GitHub（workspace issue 上报、data 目录 PR/merge 记录、open-meetings 会议纪要、Jouleverse/wiki blog 署名）；8 月起不再经飞书中转。
      已核验：2026-09-24 由小Roc 按公开数据源逐格独立复算，与飞书《2026年8月powh复核明细表》29 人 × 13 列零差异；总工作量 260h、激励 1199.84 万wJ + 创世金库 0.16 万wJ = 1200 万wJ。
      变更记录：v1.8 = 首版定稿；v1.0–v1.7 的修订轨迹见 PR #102。
 -->
 {| class="wikitable" style="font-size:85%; text-align:center"
-|+ '''2026年8月 PoWh 原始数据溯源表（raw）'''　——　本表为原始数据溯源表；同月数据汇总见 [[https://github.com/Jouleverse/workspace/blob/main/data/powh-data-202608.mediawiki|powh-data-202608.mediawiki]]
+|+ '''2026年8月 PoWh 原始数据溯源表（raw）'''　——　本表为原始数据溯源表；同月数据汇总见 [[https://github.com/Jouleverse/workspace/blob/main/data/powh-data-202608-old.mediawiki|powh-data-202608-old.mediawiki]]
 |-
 | colspan="32" style="text-align:left; background:#f2f2f2" | ''【表头第二行（斜体字）·计件标准说明】'''计件标准'''即 rev9 每个 WP 表格的中间列（三列为：工作项、计件标准、取数来源）——把 JV 规定的单位工作量（1 次 / 1 个 / 1 篇…）折算成小时数的标准；'''工时（wh）= 工作量（X 次 / X 个 / X 篇…）× 计件标准'''。例：多签 0.5h/月/钱包/每位当月在册签名人；记账节点 5h/月/独立IP节点；会议主持 2h/次。工作量单位（件 / 次 / 个 / 篇）写在列名里；标「非标上报/wh」的列不适用计件标准，直接填上报小时数（计件标准 = 1）。''
 |-
@@ -181,8 +181,8 @@
 ** 口径说明：审计月报'''名单'''为 记账 15 / 见证 27；扣除'''审计未通过''' 3 人（J-5 记账；J-24、J-43 见证）→ 本表 '''记账 14 / 见证 25'''。
 * WP-3 非标：J-25「WP-3 PoWh 统计和执行 总计 7h」→ [[https://github.com/Jouleverse/workspace/issues/3#issuecomment-5519336627|#issuecomment-5519336627]]。
 * WP-3 执行：J-29「执行 202512-202606 共 7 个月份」→ [[https://github.com/Jouleverse/workspace/issues/3#issuecomment-5350229945|#issuecomment-5350229945]]。
-* WP-3 分工（轮值角色）：取数自'''上月 data 表'''（[[https://github.com/Jouleverse/workspace/blob/main/data/powh-data-202607.mediawiki|powh-data-202607.mediawiki]]）的表头字段 —— '''统计人 J-53｜录入git hub J-53｜统计主管 J-67｜检查及合并 J-67'''（与飞书 8 月复核表一致）。
-** 链路说明：每月两张表——本月的 raw 表（计算层）其 WP-3 分工取自'''上月'''的 data 表表头；本月 data 表表头（即本月自身分工）又供'''下月''' raw 表取数，如此首尾相连。8 月实际分工为'''统计人/录入git hub = J-53、统计主管/检查及合并 = J-67'''（与本表行数据一致：J-53 统计 1 次＋录入 1 次＝6h、J-67 主管 1 次＋合并 1 次＝3h），已据此更正 `powh-data-202608.mediawiki` 表头（2026-11-29）；原写作「统计人/录入 = J-67、统计主管/检查及合并 = J-53」，与行数据相反，系笔误。另：上述「抄上月 data 表表头」的做法已于 2026-11-29 废止，改为按本月实际分工填写。
+* WP-3 分工（轮值角色）：取数自'''上月 data 表'''（[[https://github.com/Jouleverse/workspace/blob/main/data/powh-data-202607-old.mediawiki|powh-data-202607-old.mediawiki]]）的表头字段 —— '''统计人 J-53｜录入git hub J-53｜统计主管 J-67｜检查及合并 J-67'''（与飞书 8 月复核表一致）。
+** 链路说明：每月两张表——本月的 raw 表（计算层）其 WP-3 分工取自'''上月'''的 data 表表头；本月 data 表表头（即本月自身分工）又供'''下月''' raw 表取数，如此首尾相连。8 月实际分工为'''统计人/录入git hub = J-53、统计主管/检查及合并 = J-67'''（与本表行数据一致：J-53 统计 1 次＋录入 1 次＝6h、J-67 主管 1 次＋合并 1 次＝3h），已据此更正 `powh-data-202608-old.mediawiki` 表头（2026-11-29）；原写作「统计人/录入 = J-67、统计主管/检查及合并 = J-53」，与行数据相反，系笔误。另：上述「抄上月 data 表表头」的做法已于 2026-11-29 废止，改为按本月实际分工填写。
 * WP-6 会议：`Jouleverse/open-meetings` 定稿纪要 [[https://github.com/Jouleverse/open-meetings/blob/main/core/CGC20260802.md|CGC20260802]]、[[https://github.com/Jouleverse/open-meetings/blob/main/core/CGC20260809.md|CGC20260809]]、[[https://github.com/Jouleverse/open-meetings/blob/main/core/CGC20260816.md|CGC20260816]]、[[https://github.com/Jouleverse/open-meetings/blob/main/core/CGC20260823.md|CGC20260823]]、[[https://github.com/Jouleverse/open-meetings/blob/main/core/CGC20260830.md|CGC20260830]] 的「会务人员 / 贡献区」，以及 [[https://github.com/Jouleverse/wiki/tree/main/blog/2026/202608|Jouleverse/wiki blog/2026/202608]] 发布版署名（本月 5 场：预定 J-0×3 / J-67×2；主持兼书记员 J-0×3 / J-67×1 / J-53×1；讨论区发言 J-53×5 / J-0×4 / J-25×4 / J-67×1）。
 * WP-7 链代码开发非标：J-29「总计 1h」→ [[https://github.com/Jouleverse/workspace/issues/7#issuecomment-5522443788|issue #7 #issuecomment-5522443788]]。
 * WP-8 区块浏览器非标：J-25「24h」→ [[https://github.com/Jouleverse/workspace/issues/8#issuecomment-5519035577|issue #8 #issuecomment-5519035577]]。
