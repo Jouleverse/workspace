@@ -27,7 +27,7 @@
 | 
 |}
 
-== 2026年10月统计数据表 统计数据源地址:https://github.com/Jouleverse/workspace/blob/main/data/powh202610-raw.mediawiki （列名称内嵌原始链接） ==
+== 2026年10月统计数据表 统计数据源地址:https://github.com/Jouleverse/workspace/blob/main/data/powh202610-raw-old.mediawiki （列名称内嵌原始链接） ==
 
 统计人：J-53
 {|
@@ -131,7 +131,7 @@
 == 备注 ==
 
 * 本表按 rev10 编制，由 10 月 raw 提纯（本表只列合计 >0 者，raw 为 31 行全量，含 J-5／J-14／J-52／J-57／J-58／J-60／J-61／J-65／J-69 九名零工时者）。
-* 数据溯源：raw 溯源表 [[https://github.com/Jouleverse/workspace/blob/main/data/powh202610-raw.mediawiki|powh202610-raw.mediawiki]]（v1.3，2026-12-05 更正；双向互链）。
+* 数据溯源：raw 溯源表 [[https://github.com/Jouleverse/workspace/blob/main/data/powh202610-raw-old.mediawiki|powh202610-raw-old.mediawiki]]（v1.3，2026-12-05 更正；双向互链）。
 * '''行集'''：沿用 9 月条件式口径（本人当月有计件型身份且身份成立，或任一 WP 有效工时 >0），与 9 月同规则；全名册口径另提 rev11，经 CGC 通过后自 2026.11 月统计轮次起适用，本表不适用。J-1（芳芳）本月有链上签到但无任何 WP 工作量，不进表。
 * '''WP-8 列（与 9 月表唯一的列结构差异）'''：10 月首次有人上报 WP-8 区块浏览器（J-25 43h ＋ J-53 53h ＝ 96h），按 rev10「当月有统计的 WP 才建列」建列，列位照 8 月 data 表（WP-7 之后、WP-13 之前）。本表 13 列，9 月表 12 列。
 * '''WP-3 口径（19h）'''：双人配置 9h（J-53 统计 4h ＋ 录入 2h ＝ 6h；J-67 轮值统计主管 2h ＋ 合并 1h ＝ 3h）＋ J-67 规范修订非标 10h（[[https://github.com/Jouleverse/workspace/issues/3#issuecomment-6718968628|issue #3 上报]]）。执行发放 2h 因 10 月无发放执行证据不计。
