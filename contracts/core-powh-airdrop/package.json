@@ -1,0 +1,21 @@
+{
+  "name": "core-powh-airdrop",
+  "version": "1.0.0",
+  "description": "Core PoWh 激励发放合约（JIPS#16）：推送式 · 72h 挑战期 · 数资分离",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "test": "node test/airdrop.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "ethers": "^6.13.4",
+    "ganache": "^7.9.2",
+    "solc": "^0.8.20"
+  }
+}
